@@ -79,9 +79,11 @@
 備註：
 - 台灣三星電子股份有限公司於 <https://www.samsung.com/tw/smartphones/galaxy-s24/specs> 聲稱 Galaxy S24 Plus 之 NCC型式認證號碼為 CCAK235G0150T3，但於 [QRY02 型式認證資料查詢](https://nccmember.ncc.gov.tw/etrade2/QRY/QRY02)中設備名稱、廠牌、型號均為申請者申請保密。
 - 台灣大哥大[商品名 Galaxy S25 Plus](https://www.myfone.com.tw/mfo/buy/prod/P0000203692351?prodSortUid=34850) 所示 NCC型式認證號碼為 Galaxy S25 SM-S9310 之NCC型式認證號碼 CCAK245G0160T1。
+- 根據 <https://www.reddit.com/r/androidterminal/wiki/index>，截至目前以上商品均不支援 Terminal (`com.android.virtualization.terminal`)。
 
 來源：
 - <https://www.samsung.com/tw/smartphones>
 - <https://nccmember.ncc.gov.tw/etrade2/QRY/QRY02>
 - <https://tsar3000.com>
 - <https://www.myfone.com.tw/mfo/buy>
+- <https://www.reddit.com/r/androidterminal/wiki/index>
